@@ -11,7 +11,7 @@ Welcome to the devopsjohannesburg wiki!
 
 Time|Room 1|Room 2|Room 3|
 ----|------------|---------|--------|
-14:50|[whatdoesadevopspipelinelooklike](wiki/whatdoesadevopspipelinelooklike)|[Metrics](wiki/Metrics)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
+14:50|[devopspipeline](wiki/devopspipeline)|[Metrics](wiki/Metrics)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
 15:50|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
 
 
