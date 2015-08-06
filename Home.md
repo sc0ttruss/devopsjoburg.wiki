@@ -9,7 +9,7 @@ Welcome to the devopsjohannesburg wiki!
 
 ### Thursday
 
-Time|Session 1|Session 2|Session 3|
+Time|Room 1|Room 2|Room 3|
 ----|------------|---------|--------|
 14:50|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
 15:50|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
