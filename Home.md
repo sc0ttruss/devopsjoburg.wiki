@@ -20,20 +20,26 @@ Time Event
 
 08:00 Registration and Breakfast
 
-08:30 Welcome      Josef Langerman
+08:30 Welcome          -  Josef Langerman
 
-08:40 Opening Keynote - DevOps KungFu  Adam Jacob
+08:40 Opening Keynote - DevOps KungFu      -  Adam Jacob
 
-Presenter / Leader
-Adam Jacob Justin Arbuckle
-Compliance at Velocity
-Break for Coffee
-Community Presentations:
+10:10 Compliance at Velocity  -  Justin Arbuckle
+
+10:40 Break for Coffee
+
+11:00 Community Presentations:
+
 - The Standard Bank Journey
+
 - The Nedbank Journey
+
 - The Absa Journey
+
 - Pitfalls of Agile
+
 - The JSE Journey
+
 20 minutes each with time for questions
 13:30 Lunch and Networking
 10:10 10:40 11:00
