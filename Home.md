@@ -11,18 +11,20 @@ Welcome to the devopsjohannesburg wiki!
 
 Time|Session 1|Session 2|Session 3|
 ----|------------|---------|--------|
-1345|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
-1445|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
-1545|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
+14:50|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
+15:50|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|[Editandreplacewithtitle](wiki/Editandreplacewithtitle)|
 
 
-Thursday 6th August
+#Thursday 6th August
 Time Event
+
 08:00 Registration and Breakfast
-08:30 Welcome
-08:40 Opening Keynote - DevOps KungFu
+
+08:30 Welcome      Josef Langerman
+
+08:40 Opening Keynote - DevOps KungFu  Adam Jacob
+
 Presenter / Leader
-Josef Langerman
 Adam Jacob Justin Arbuckle
 Compliance at Velocity
 Break for Coffee
